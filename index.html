@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#09161c"><meta name="description" content="رادار ارزش‌گذاری نسبی بازار ایران">
+  <link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css">
+  <title>رادار ارزش بازار</title>
+</head>
+<body>
+  <main class="app">
+    <header>
+      <div><p class="eyebrow">رصد بازار ایران</p><h1>رادار ارزش بازار</h1></div>
+      <button id="refresh" class="icon" aria-label="به‌روزرسانی">↻</button>
+    </header>
+    <section class="hero">
+      <div><span class="badge" id="marketMood">ارزش‌گذاری نسبی به دلار</span><h2 id="summary">دارایی را با ارزش منصفانه‌اش مقایسه کنید، نه فقط قیمت دیروز.</h2></div>
+      <div class="updated" id="updated">در حال آماده‌سازی…</div>
+    </section>
+    <div class="switch"><button class="active" data-view="value">ارزش ذاتی</button><button data-view="flow">جریان پول</button></div>
+    <section class="stat-grid" aria-label="خلاصه بازار">
+      <article><span>ارزنده‌ترین</span><strong id="goldTotal">—</strong><small>نسبت به دلار</small></article>
+      <article><span>ارزش منصفانه</span><strong id="stockTotal">—</strong><small>میانگین بازارها</small></article>
+      <article><span>گران‌ترین</span><strong id="fixedTotal">—</strong><small>نسبت به دلار</small></article>
+    </section>
+    <section class="panel"><div class="section-title"><h3 id="marketsTitle">کدام بازار زیر ارزش منصفانه است؟</h3><span id="marketsUnit">نمونهٔ مدل</span></div><div id="markets" class="markets"></div></section>
+    <section class="panel"><div class="section-title"><h3 id="industryTitle">سهام ارزنده به دلار</h3><button class="text-btn" id="onlyPositive">فقط زیر ارزش</button></div><div id="industries" class="industries"></div></section>
+    <section class="panel"><div class="section-title"><h3>جمع‌بندی هفتهٔ گذشته</h3><span>شنبه تا چهارشنبه</span></div><div id="weekly"></div></section>
+    <section class="panel signals"><div class="section-title"><h3>منطق ارزش‌گذاری</h3><span>تفسیر خودکار</span></div><div id="signals"></div></section>
+    <section class="note">اعداد این نسخه نمونه‌اند و توصیهٔ خرید یا فروش نیستند. ارزش منصفانهٔ هر بازار با مدل مخصوص خودش و با دلار آزاد سنجیده می‌شود.</section>
+  </main>
+  <nav><button class="active">رادار</button><button id="watchlist">دیده‌بان</button><button id="about">راهنما</button></nav>
+  <dialog id="dialog"><button class="close">×</button><div id="dialogContent"></div></dialog>
+  <script src="app.js"></script>
+</body></html>
